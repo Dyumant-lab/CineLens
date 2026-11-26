@@ -1,0 +1,17 @@
+{
+  "version": "0.1.0",
+  "files": [
+    {
+      "name": "CineLens-0.1.0-win64.zip",
+      "sha256": "88e2996bc42d3ff6f23d959ccdf23575ee1cdc6ca5119bd55440337855049f58",
+      "sizeMB": 95.4,
+      "kind": "portable"
+    },
+    {
+      "name": "CineLens-0.1.0-win64-setup.exe",
+      "sha256": "4f05eadfd52077d64d735c96e2ec091fd6b2fc2e028b6ee4d5d2fb6fd92e27fb",
+      "sizeMB": 68.8,
+      "kind": "installer"
+    }
+  ]
+}

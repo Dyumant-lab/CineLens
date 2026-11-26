@@ -1,0 +1,38 @@
+// Windows resources: the program icon shown in Explorer, the taskbar and shortcuts, and the version
+// information shown in file properties, the installer and security tools.
+#include <winver.h>
+
+IDI_ICON1 ICON "cinelens.ico"
+
+// Keep in step with project(CineLens VERSION ...) in CMakeLists.txt (tools\package.ps1 checks that they match).
+#define CL_VER_NUM 0,1,0,0
+#define CL_VER_STR "0.1.0.0"
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION CL_VER_NUM
+PRODUCTVERSION CL_VER_NUM
+FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
+FILEFLAGS 0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+FILESUBTYPE VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName", "Dyumant Labs, Dyumant Technology and Solutions LLP"
+            VALUE "FileDescription", "CineLens video editor"
+            VALUE "FileVersion", CL_VER_STR
+            VALUE "InternalName", "CineLens"
+            VALUE "LegalCopyright", "Copyright (C) Dyumant Technology and Solutions LLP. GNU GPL v3."
+            VALUE "OriginalFilename", "CineLens.exe"
+            VALUE "ProductName", "CineLens"
+            VALUE "ProductVersion", CL_VER_STR
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END

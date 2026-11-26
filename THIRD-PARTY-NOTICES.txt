@@ -1,0 +1,30 @@
+CineLens third-party components
+================================
+
+CineLens itself is free software under the GNU General Public License, version 3 (see LICENSE).
+It uses the following components. Each keeps its own licence.
+
+FFmpeg (libavcodec, libavformat, libavfilter, libavutil, libswscale, libswresample)
+    Shared build of FFmpeg 8.1 with GPL components enabled ("gpl-shared" package from BtbN's
+    FFmpeg-Builds). Because it is built with GPL parts it is used under the GNU GPL, version 3.
+    https://ffmpeg.org/   https://github.com/BtbN/FFmpeg-Builds
+    That build includes, among others:
+      x264 (GPL v2 or later), x265 (GPL v2), SVT-AV1 (BSD-3-Clause-Clear / AOM patent licence),
+      Rubber Band (GPL v2 or later; used for pitch-preserving speed changes),
+      zimg (WTFPL; colour conversion through FFmpeg's zscale filter).
+    The complete list, with licence texts, is shipped in the "licenses" notes of that package.
+
+Qt 6 (Core, Gui, Widgets, Svg, Network)
+    Used as dynamic libraries under the GNU Lesser General Public License, version 3.
+    https://www.qt.io/   Licence text: https://www.gnu.org/licenses/lgpl-3.0.html
+    Qt includes HarfBuzz (MIT) for text shaping, which is what renders Hindi and other complex scripts.
+
+miniaudio
+    Audio output. Public domain / MIT No Attribution (see windows-app/third_party/miniaudio/LICENSE).
+    https://miniaud.io/
+
+Microsoft Visual C++ runtime (vcruntime, msvcp)
+    Redistributed unchanged under Microsoft's redistribution terms for the Visual C++ runtime.
+
+If you redistribute CineLens you must also offer the corresponding source code of CineLens and of any
+GPL component you ship, as the GNU GPL requires. The CineLens source is the repository this file is in.
